@@ -1,0 +1,23 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Amrita Dubey
+Roll Number: 2601730049
+Date: Thu Dec  3 17:33:07 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: Intel(R) Core(TM) Ultra 7 155H
+Number of Cores: 22
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.5Gi
+Used Memory: 585Mi
+
+---------- TOP 3 PROCESSES BY CPU ----------
+    PID COMMAND         %CPU
+     89 systemd-udevd    0.0
+   1570 wsl-pro-service  0.0
+      1 systemd          0.0
+
+Report generated successfully.
+==========================================
